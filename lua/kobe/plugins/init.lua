@@ -29,6 +29,9 @@ return {
         "python",
         "cpp",
         "c",
+        "rust",
+        "astro",
+        "typescript",
 
         "bash",
         "markdown",
