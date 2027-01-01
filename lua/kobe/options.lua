@@ -15,6 +15,9 @@ vim.opt.relativenumber = true
 -- Disable line wrapping
 vim.opt.wrap = false
 
+-- Keep context visible above and below the cursor
+vim.opt.scrolloff = 8
+
 ---------------------------------------------------------------------
 -- Code Folding (Tree-sitter)
 ---------------------------------------------------------------------

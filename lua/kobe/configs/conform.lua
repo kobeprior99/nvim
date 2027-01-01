@@ -6,11 +6,12 @@ local options = {
     -- html = { "prettier" },
   },
 
-  -- format_on_save = {
-  --   -- These options will be passed to conform.format()
-  --   timeout_ms = 500,
-  --   lsp_fallback = true,
-  -- },
+  -- Only the formatters listed above run on save. "never" stops clangd/texlab
+  -- from restyling C++ and LaTeX files; use <leader>fm to format those by hand.
+  format_on_save = {
+    timeout_ms = 1000,
+    lsp_format = "never",
+  },
 }
 
 return options
